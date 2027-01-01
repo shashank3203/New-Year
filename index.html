@@ -1,0 +1,114 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>A New Year With You, Mohita ❤️</title>
+<meta name="claude:search" content="A romantic New Year surprise in eleven chapters: a love letter, photo gallery, midnight countdown with fireworks, songs, promises, bucket list and a galaxy of messages. Dark night-sky design.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Great+Vibes&family=Mulish:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--ink:#080B18;--navy:#10172B;--wine:#8B1538;--rose:#FF6B9D;--blush:#FFC2D1;--gold:#FFD700;--white:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0);padding-bottom:env(safe-area-inset-bottom,0)}
+*{box-sizing:border-box}html,body{margin:0;height:100%}
+body{background:var(--ink);color:var(--white);font:16px/1.65 Mulish,sans-serif;overflow:hidden;transition:background 1s}
+canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+main{position:relative;height:100%;overflow-y:auto;padding:60px 18px 110px;text-align:center}
+.page{max-width:760px;margin:auto;animation:in .9s both}
+@keyframes in{from{opacity:0;transform:translateY(24px) scale(.98);filter:blur(8px)}}
+h1,h2{font:700 clamp(2rem,7vw,3.4rem)/1.15 'Cormorant Garamond',serif;margin:.3em 0 .7em;text-wrap:balance}
+.script{font-family:'Great Vibes',cursive;color:var(--blush);font-size:2rem}
+p{white-space:pre-line}
+button,.file{font:700 1rem Mulish,sans-serif;color:var(--white);background:linear-gradient(120deg,var(--wine),var(--rose));border:0;border-radius:40px;padding:12px 24px;margin:6px;cursor:pointer;transition:.25s;display:inline-block}
+button:hover,.file:hover{box-shadow:0 0 26px var(--rose);transform:translateY(-2px)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.glass{background:#ffffff0d;border:1px solid #ffc2d138;border-radius:18px;padding:16px;backdrop-filter:blur(8px)}
+nav{position:fixed;bottom:env(safe-area-inset-bottom,0);left:0;right:0;text-align:center;padding:8px;background:linear-gradient(#0000,var(--ink) 40%);z-index:3}
+nav button{padding:8px 16px;margin:2px}#dots button{width:12px;height:12px;padding:0;background:#ffffff40}#dots button.on{background:var(--gold)}
+#mute{position:fixed;top:calc(env(safe-area-inset-top,0px) + 8px);right:8px;z-index:4;padding:8px 14px}
+.line{border-left:2px solid var(--rose);text-align:left;margin-left:8px}.line div{position:relative;margin:0 0 18px 22px;animation:in .8s both}.line div:before{content:'♥';position:absolute;left:-31px;top:14px;color:var(--rose);text-shadow:0 0 12px var(--rose)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
+.flip{perspective:800px;background:none;padding:0;margin:0;height:150px;border-radius:18px}
+.flip span{display:block;position:relative;height:100%;transform-style:preserve-3d;transition:transform .7s}
+.flip i{position:absolute;inset:0;display:grid;place-content:center;backface-visibility:hidden;-webkit-backface-visibility:hidden;font-style:normal;padding:10px;border-radius:18px;background:var(--navy);border:1px solid #ff6b9d66}
+.flip i+i{transform:rotateY(180deg);background:var(--wine)}.flip.on span{transform:rotateY(180deg)}
+.photos{columns:2 180px;gap:14px}figure{break-inside:avoid;margin:0 0 16px;background:#fff;color:#321;padding:8px 8px 10px;rotate:-2deg;transition:.3s}figure:nth-child(even){rotate:2deg}figure:hover{rotate:0deg;scale:1.04;box-shadow:0 0 30px var(--rose)}figure img{width:100%;display:block;cursor:zoom-in}figure input{width:100%;border:0;text-align:center;font:1.3rem 'Great Vibes',cursive}figure button{padding:2px 10px;font-size:.8rem}
+dialog{border:0;background:#000e;color:#fff;max-width:95vw;text-align:center}dialog img{max-width:85vw;max-height:70vh}
+.env{font-size:6rem;background:none;animation:float 3s infinite}@keyframes float{50%{translate:0 -10px}}
+.paper{background:#fff4f6;color:#3a1020;text-align:left;padding:26px;border-radius:6px;font:1.25rem/1.7 'Cormorant Garamond',serif;transform-origin:top;animation:unfold 1.1s both}@keyframes unfold{from{transform:perspective(900px) rotateX(-85deg);opacity:0}}
+.count{display:flex;justify-content:center;gap:8px}.count div{flex:1;max-width:130px}.count b{display:block;font:700 clamp(2.2rem,10vw,4.5rem) 'Cormorant Garamond',serif;color:var(--gold);text-shadow:0 0 22px #ffd70099;animation:tick .5s}@keyframes tick{from{transform:rotateX(90deg)}}
+.big{font-size:clamp(3rem,15vw,7rem);color:var(--gold);text-shadow:0 0 40px var(--rose);animation:pop 1.4s both}@keyframes pop{from{scale:.2;opacity:0}}
+.bars{display:flex;gap:4px;height:60px;align-items:flex-end;justify-content:center}.bars i{width:8px;height:12%;background:var(--gold);border-radius:4px}.playing .bars i{animation:eq .7s infinite alternate}@keyframes eq{to{height:100%}}
+.disc{width:160px;height:160px;border-radius:50%;margin:auto;display:grid;place-content:center;font-size:3rem;background:repeating-radial-gradient(#111 0 4px,#3a1020 5px 7px)}.playing .disc{animation:spin 6s linear infinite}@keyframes spin{to{rotate:360deg}}
+input[type=range]{width:100%;accent-color:var(--rose)}input[type=text]{padding:12px;border-radius:30px;border:1px solid var(--blush);background:var(--navy);color:#fff;max-width:100%}
+.sky{position:relative;height:430px;border-radius:24px;background:radial-gradient(at 30% 30%,#9B5DE577,#0000 60%),radial-gradient(at 70% 70%,#8B153899,#0000 60%)}.sky button{position:absolute;background:none;font-size:1.5rem;padding:6px;margin:0;color:var(--gold);animation:tw 2s infinite alternate}@keyframes tw{to{opacity:.35}}
+.gift{font-size:8rem;background:none}.shake{animation:shake .15s 8}@keyframes shake{50%{rotate:12deg;translate:8px}}
+.heart{font-size:6rem;color:var(--rose);animation:grow 3s infinite alternate;background:none}@keyframes grow{to{scale:1.3;filter:drop-shadow(0 0 30px var(--rose))}}
+#load{position:fixed;inset:0;z-index:9;background:var(--ink);display:grid;place-content:center;text-align:center;transition:opacity .8s;pointer-events:none}
+.love{font-family:'Great Vibes',cursive;line-height:1.3;margin:.5em 0;animation:glow 1.6s infinite alternate}.love .row{display:block;font-size:clamp(2.8rem,12vw,5rem)}.love .row+.row{font-size:clamp(4rem,20vw,8rem)}.love .word{display:inline-block;white-space:nowrap;margin:0 .15em}.love b{display:inline-block;padding:0 .02em;font-weight:400;background:linear-gradient(100deg,#FFD700,#FF6B9D,#FFC2D1,#FFD700) 0/300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:rise .8s both,shine 3s linear infinite}@keyframes rise{from{opacity:0;transform:translateY(40px) scale(.3) rotate(-20deg)}}@keyframes shine{to{background-position:300% 0}}@keyframes glow{from{filter:drop-shadow(0 0 6px #FF6B9D)}to{filter:drop-shadow(0 0 22px #FF6B9D)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<canvas id="c" aria-hidden="true"></canvas>
+<div id="load"><div class="heart">♥</div><p>Preparing something magical for Mohita…</p></div>
+<button id="mute" aria-label="Mute or unmute">🔊</button>
+<main id="m"></main>
+<nav><button id="prev">Back</button><span id="where"></span><button id="next">Next</button><div id="dots"></div></nav>
+<dialog id="box"><img alt=""><p></p><button data-s="-1">Previous</button><button id="slide">Slideshow</button><button data-s="1">Next</button><button id="shut">Close</button></dialog>
+<script>
+// ✏️ EDIT EVERYTHING HERE
+const C={her:'Mohita',me:'Shashank',
+songs:[{u:'songs/song1.mp3',t:'A Song For You 💕'}, { u: 'songs/song2.mp3', t: 'A Song From Me ❤️' }, { u: 'songs/song3.mp3', t: 'Our Song 💝' }], // put the files in the songs folder
+photos:[{ u: "photos/photo1.jpg", t: "A beautiful memory ❤️" },{ u: "photos/photo2.jpg", t: "My favourite moment 💕" },{ u: "photos/photo3.jpg", t: "Forever my favourite person 🥰" },{ u: "photos/photo4.jpg", t: "A moment worth remembering ✨" },{ u: "photos/photo5.jpg", t: "Happiness looks like this ❤️" },{ u: "photos/photo6.jpg", t: "One of my favourite memories 💗" },{ u: "photos/photo7.jpg", t: "My happy place 🌹" },{ u: "photos/photo8.jpg", t: "A picture full of love 💞" },{ u: "photos/photo9.jpg", t: "My favourite smile 😍" },{ u: "photos/photo10.jpg", t: "Together is my favourite place ❤️" },{ u: "photos/photo11.jpg", t: "A little piece of forever 💫" },{ u: "photos/photo12.jpg", t: "Us, making memories forever 🥹❤️" },{ u: "photos/photo13.jpg", t: "My today, tomorrow and always ❤️" },{ u: "photos/photo14.jpg", t: "A memory I'll cherish forever 🫶" }], // e.g. {u:'photos/1.jpg',t:'Our first trip'}
+timeline:[['The day we met','26/08/2026','I didn’t know then how much you’d come to mean to me.'],['Our first conversation','03/07/2026','Kya haal(edited).'],['Our first special memory','21/10/2026','The day was so special, I dont need to explain.'],['Our happiest day','Everyday','Everyday is special when you are with me.'],['A date to remember','06/12/2026','Our first kiss😘.']],
+letter:'My dearest Mohita,\n\nAs this year ends, I want you to know how much you mean to me. Thank you for your care, your smile and all the little moments we share.\n\nI wish you a new year full of happiness, good health and dreams that come true. Whatever it brings, I’m glad to have you beside me.\n\nHappy New Year. ❤️',
+promises:['keep making you smile','support your dreams','stand beside you','make more beautiful memories','listen and understand','appreciate the little things','keep choosing us','be honest with you','be patient when things are hard','celebrate your wins','respect your feelings and always value you','make every effort to be your safe place'],
+bucket:['Play badminton together','Watching and counting stars together whole night','Watch movies with you in theatre','Go to a concert','Endless night walk and deep talks','Go on a long drive','Watch the sunrise together','Travel somewhere beautiful','Take countless photographs','Explore new places','Celebrate more New Years'],
+stars:['You make my world brighter.','You are my favourite person.','You make ordinary days extraordinary.','You are my favourite notification.','I hope we make a million more memories.','You feel like home.','I’m proud of you.','Your happiness matters to me.','You’re my best hello.','I’d choose you again and everytime.','You are my calm.','Life is sweeter with you.','I love how you laugh.','You’re my lucky star.','Stay with me under this sky.'],
+surprise:'My real gift is a promise: one day this year, chosen by you, planned entirely by me. 🌹'};
+const $=s=>document.querySelector(s),m=$('#m');
+function el(t,p,txt,cls){const e=document.createElement(t);if(txt)e.textContent=txt;if(cls)e.className=cls;p&&p.append(e);return e}
+const btn=(p,t,f,c)=>{const b=el('button',p,t,c);b.onclick=f;return b};
+const store={get(k,d){try{return JSON.parse(localStorage[k])}catch(e){return d}},set(k,v){try{localStorage[k]=JSON.stringify(v)}catch(e){}}};
+let cur=0,db,songs=[];
+function save(){try{const s=db.transaction('s','readwrite').objectStore('s');s.put(songs,'s')}catch(e){}}
+try{const r=indexedDB.open('love',1);r.onupgradeneeded=()=>r.result.createObjectStore('s');r.onsuccess=()=>{db=r.result;const s=db.transaction('s').objectStore('s');s.get('s').onsuccess=e=>{songs=e.target.result||[]}}}catch(e){}
+function picker(p,label,accept,f){const l=el('label',p,label,'file'),i=el('input',l);i.type='file';i.accept=accept;i.multiple=true;i.hidden=true;l.tabIndex=0;l.onkeydown=e=>{if(e.key=='Enter')i.click()};i.onchange=()=>f([...i.files])}
+// sound: an original soft melody, or your uploaded songs
+let ac,muted=false,note=0,track=0,au=new Audio();au.volume=.6;
+function beep(f,d=1.4,v=.05){if(!ac||muted)return;const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=f;g.gain.setValueAtTime(v,ac.currentTime);g.gain.exponentialRampToValueAtTime(.001,ac.currentTime+d);o.connect(g).connect(ac.destination);o.start();o.stop(ac.currentTime+d)}
+function audio(){if(ac)return;try{ac=new AudioContext();setInterval(()=>{if(au.paused)beep([262,330,392,494,440,392,330,294][note++%8],1.8,.035)},700)}catch(e){}}
+const list=()=>[...C.songs,...songs.map(s=>({t:s.n,f:s.f}))];
+function play(i){const l=list();if(!l.length)return;track=(i+l.length)%l.length;au.src=l[track].u||URL.createObjectURL(l[track].f);au.play().catch(()=>{})}
+au.onended=()=>play(track+1);
+$('#mute').onclick=e=>{muted=!muted;au.muted=muted;e.target.textContent=muted?'🔇':'🔊'};
+// particles
+const cv=$('#c'),x=cv.getContext('2d'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;let W,H,parts=[];
+function size(){W=cv.width=innerWidth;H=cv.height=innerHeight}size();onresize=size;
+const bg=Array.from({length:70},(_,i)=>({x:Math.random(),y:Math.random(),s:Math.random()*2+.5,h:i<12}));
+function burst(px,py,n=30,ch){if(still)return;const col=['#FFD700','#FF6B9D','#FFC2D1','#9B5DE5','#fff'][Math.random()*5|0];for(let i=0;i<n;i++){const a=Math.random()*7,v=Math.random()*4+1;parts.push({x:px,y:py,a:Math.cos(a)*v,b:Math.sin(a)*v,l:1,col,ch})}}
+let T=0;(function draw(){T+=.01;x.clearRect(0,0,W,H);for(const s of bg){x.globalAlpha=.35+.35*Math.sin(T*3+s.x*40);if(s.h){x.fillStyle='#FF6B9D';x.font=s.s*8+'px serif';x.fillText(cur==6?'✿':'♥',s.x*W,((s.y-T*.03)%1+1)%1*H)}else{x.fillStyle='#fff';x.fillRect(s.x*W,s.y*H,s.s,s.s)}}
+parts=parts.filter(p=>p.l>0);for(const p of parts){p.x+=p.a;p.y+=p.b;p.b+=.04;p.l-=.013;x.globalAlpha=Math.max(p.l,0);x.fillStyle=p.col;p.ch?x.fillText(p.ch,p.x,p.y):x.fillRect(p.x,p.y,3,3)}x.globalAlpha=1;requestAnimationFrame(draw)})();
+onpointermove=e=>{if(e.pointerType=='mouse'&&Math.random()<.25)burst(e.clientX,e.clientY,1)};
+onpointerdown=e=>{if(e.target.closest('button'))burst(e.clientX,e.clientY,10,'♥')};
+let timers=[];const every=(f,t)=>timers.push(setInterval(f,t));
+function show(n=8){for(let i=0;i<n;i++)timers.push(setTimeout(()=>{burst(W*(.1+.8*Math.random()),H*(.1+.45*Math.random()),90);beep(70+Math.random()*60,.5,.15)},i*600))}
+const now=new Date(),newYear=now.getMonth()==0?now.getFullYear():now.getFullYear()+1,target=new Date(newYear,0,1);
+const locked=()=>Date.now()<target;
+function lock(){$('#next').style.visibility=cur==10||(cur==5&&locked())?'hidden':'';[...$('#dots').children].forEach((d,n)=>d.hidden=n>5&&locked())}
+const P=[
+['Welcome','Something special is waiting for you…',p=>{el('p',p,`Hey Mohita, my beautiful ❤️\n\nI have created something special for you.\nIt’s not just a website. It’s a little journey through my heart, filled with memories, feelings, surprises and a little magic.\n\nAre you ready?`);btn(p,'Let’s begin ❤️',()=>{audio();go(1)});el('p',p,'Use headphones for the best experience 🎧')}],
+['Our journey','Every second with you matters',p=>{const l=el('div',p,'','line');C.timeline.forEach(([t,d,s],i)=>{const c=el('div',l,'','glass');c.style.animationDelay=i*.2+'s';el('b',c,t);el('p',c,d+'\n'+s)})}],
+['Memories','Moments I wish I could relive forever',p=>{const g=el('div',p,'','photos');if(!C.photos.length)el('p',p,'Our photos are on their way ❤️');C.photos.forEach((o,i)=>{const f=el('figure',g),im=el('img',f);im.src=o.u;im.alt=o.t;im.loading='lazy';im.onclick=()=>view(i);el('figcaption',f,o.t,'script').style.cssText='color:#321;font-size:1.3rem'})}],
+['Your letter','Things I don’t always say, Mohita…',p=>{el('p',p,'I have something to tell you…');const e=btn(p,'💌',()=>open(),'env'),b=btn(p,'Open your letter 💌',()=>open());e.setAttribute('aria-label','Open envelope');function open(){audio();beep(523);e.remove();b.remove();const d=el('div',p,'','paper'),t=el('p',d);let i=0;const a=[...C.letter];every(()=>{if(i<a.length)t.textContent+=a[i++];else if(i++==a.length)el('p',d,'With all my love,\n'+C.me,'script').style.color='#8B1538'},35)}}],
+['Our song','Every love story has a soundtrack',p=>{const w=el('div',p,'','glass');el('div',w,'♫','disc');const t=el('h3',w),bars=el('div',w,'','bars');for(let i=0;i<18;i++)el('i',bars).style.animationDelay=-i*.13+'s';const pr=el('input',w);pr.type='range';pr.value=0;pr.setAttribute('aria-label','Progress');pr.oninput=()=>{if(au.duration)au.currentTime=pr.value/100*au.duration};btn(w,'Previous',()=>play(track-1));btn(w,'Play / pause',()=>{audio();if(!au.src)play(0);else au.paused?au.play():au.pause()});btn(w,'Next',()=>play(track+1));el('p',w,'Volume');const vol=el('input',w);vol.type='range';vol.value=au.volume*100;vol.setAttribute('aria-label','Volume');vol.oninput=()=>au.volume=vol.value/100;picker(p,'Add our songs','audio/*',f=>{songs.push(...f.map(f=>({n:f.name.replace(/\.\w+$/,''),f})));save();play(list().length-f.length)});every(()=>{t.textContent=list()[track]?list()[track].t:'Add a song. Put the artist in the file name.';w.classList.toggle('playing',!au.paused);pr.value=au.currentTime/au.duration*100||0},300)}],
+['New Year','A new year, a new chapter, a million more moments with you',p=>{const a=el('div',p);let done=false;function party(){lock();a.textContent='';el('div',a,'HAPPY NEW YEAR!','script big');el('h2',a,'Happy New Year, '+C.her+', my love! ❤️');el('p',a,'Another year begins, and all I want is to make more beautiful memories with you. May this year bring you endless happiness, beautiful smiles, exciting adventures, and countless reasons to feel loved.');el('p',a,'Here’s to another year of us, Mohita. 🥂❤️','script');btn(a,'Replay fireworks',()=>show(14));document.body.style.background='#2a0a2e';show(30);every(()=>show(2),4000)}
+el('p',a,'Counting down to another beautiful year with you…');const r=el('div',a,'','count'),v=['Days','Hours','Minutes','Seconds'].map(n=>{const d=el('div',r,'','glass'),b=el('b',d);el('small',d,n);return b});function tick(){if(done)return;let s=Math.ceil((target-Date.now())/1000);if(s<=0){done=true;party();return}[s/86400|0,(s/3600|0)%24,(s/60|0)%60,s%60].forEach((n,i)=>{const t=String(n).padStart(2,'0');if(v[i].textContent!=t){v[i].textContent=t;v[i].style.animation='none';v[i].offsetWidth;v[i].style.animation=''}});if(s<=10){beep(880,.2,.1);burst(W/2,H/2,40)}else beep(1200,.05,.01)}tick();every(tick,250)}],
+['Promises','A few promises from my heart',p=>{const g=el('div',p,'','grid');C.promises.forEach(t=>{const b=btn(g,'',()=>b.classList.toggle('on'),'flip'),s=el('span',b);el('i',s,'💗');el('i',s,'I promise to '+t+'.')});el('p',p,'New year, same person, even more love. ❤️','script')}],
+['Bucket list','A thousand adventures we still have ahead',p=>{const d=store.get('bucket',{add:[]}),g=el('div',p);function list(){g.textContent='';[...C.bucket,...d.add].forEach(t=>el('div',g,'📍 '+t,'glass').style.margin='8px 0')}list();const i=el('input',p);i.type='text';i.placeholder='Our next adventure';btn(p,'Add to list',()=>{const v=i.value.trim();if(v&&![...C.bucket,...d.add].includes(v)){d.add.push(v);store.set('bucket',d);i.value='';list()}})}],
+['Universe','If I could give you the universe…',p=>{const out=el('p',p,'Touch a star.','script'),s=el('div',p,'','sky');C.stars.forEach((t,i)=>{const b=btn(s,'★',()=>out.textContent=t);b.style.left=(8+(i*37)%80)+'%';b.style.top=(5+(i*53)%85)+'%';b.style.animationDelay=i*.2+'s';b.setAttribute('aria-label','Star '+(i+1))});const h=btn(s,'❤',()=>out.textContent='At the centre of my universe: you, Mohita.','heart');h.style.cssText='left:calc(50% - 50px);top:130px;font-size:5rem;color:#FF6B9D'}],
+['Surprise','Wait… there’s one more thing!',p=>{el('p',p,'I saved one last surprise for you, Mohita…');const g=btn(p,'🎁',()=>open(),'gift'),b=btn(p,'Open your surprise 🎁',()=>open());g.setAttribute('aria-label','Gift box');function open(){b.remove();g.classList.add('shake');timers.push(setTimeout(()=>{g.remove();el('h2',p,'🎀');el('p',p,C.surprise,'glass');loveLine(p);show(5);let n=0;btn(p,'♥',()=>{if(++n==5)el('p',p,'Secret: even on our silly, ordinary days, I’m so glad it’s you.','script')},'heart')},1300))}}],
+['Forever','This is not the end of our story',p=>{el('div',p,'🌙').style.fontSize='4rem';el('p',p,'Years will change, calendars will change, and countless New Years will come and go…\n\nBut one thing I hope never changes is the happiness of having you in my life.\n\nThank you for being you.\n\nI don’t know what every tomorrow will bring, but I hope we get to make countless beautiful memories together.\n\nHappy New Year, '+C.her+'.\nHere’s to us, to our dreams, and to every beautiful moment waiting ahead.\n\nI LOVE YOU. ❤️');el('div',p,'♥','heart');el('p',p,'Forever yours, '+C.me,'script');btn(p,'Final fireworks',()=>show(16));btn(p,'Replay our story',()=>go(0));show(8)}]];
+function alertMsg(p,t){el('p',p,t)}
+function loveLine(p){const h=el('h2',p,'','love');h.setAttribute('aria-label','I LOVE YOU '+C.her);let n=0;['I LOVE YOU',C.her].forEach(line=>{const row=el('span',h,'','row');row.setAttribute('aria-hidden','true');line.split(' ').forEach(w=>{const s=el('span',row,'','word');[...w].forEach(c=>el('b',s,c).style.animationDelay=n++*.12+'s,'+n*.12+'s')})})}
+function go(i){if(i>5&&locked()){if(cur==5)return;i=5}cur=Math.max(0,Math.min(10,i));timers.forEach(t=>{clearTimeout(t);clearInterval(t)});timers=[];parts=[];document.body.style.background=['','#10172B','#10172B','#210915','#160d2b','#080B18','#2b0b1b','#0b1b33','','#1d0b2b',''][cur];m.textContent='';const p=el('div',m,'','page');el(cur?'h2':'h1',p,P[cur][1]);P[cur][2](p);m.scrollTop=0;$('#where').textContent=` ${cur+1} of 11, ${P[cur][0]} `;[...$('#dots').children].forEach((d,n)=>d.classList.toggle('on',n==cur));lock()}
+P.forEach((q,i)=>btn($('#dots'),'',()=>go(i)).setAttribute('aria-label',q[0]));
+$('#prev').onclick=()=>go(cur-1);$('#next').onclick=()=>{audio();go(cur+1)};
+let at=0,ss;const box=$('#box');
+function view(i){const photos=C.photos;if(!photos.length)return;at=(i+photos.length)%photos.length;box.querySelector('img').src=photos[at].u;box.querySelector('p').textContent=photos[at].t;if(!box.open)box.showModal()}
+box.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>view(at+ +b.dataset.s));$('#shut').onclick=()=>box.close();$('#slide').onclick=()=>{clearInterval(ss);ss=setInterval(()=>view(at+1),3000)};box.onclose=()=>clearInterval(ss);
+onkeydown=e=>{if(e.target.tagName=='INPUT')return;if(e.key=='ArrowRight')box.open?view(at+1):go(cur+1);if(e.key=='ArrowLeft')box.open?view(at-1):go(cur-1);if(e.key=='l'){show(3);$('#where').textContent=' I love you ❤️ '}};
+go(0);setTimeout(()=>{$('#load').style.opacity=0;setTimeout(()=>$('#load').remove(),900)},1600);
+</script></body></html>
